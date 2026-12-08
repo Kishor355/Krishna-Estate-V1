@@ -1,0 +1,36 @@
+{
+  "name": "krishna-estates-ui-only",
+  "version": "0.2.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 3000",
+    "pretypecheck": "node scripts/build-stamp.mjs",
+    "typecheck": "tsc --noEmit",
+    "audit:geometry": "python3 scripts/verify-geometry.py",
+    "precheck": "node scripts/build-stamp.mjs",
+    "check": "tsc --noEmit && python3 scripts/verify-geometry.py",
+    "stamp": "node scripts/build-stamp.mjs"
+  },
+  "dependencies": {
+    "@types/three": "^0.171.0",
+    "clsx": "2.1.1",
+    "lucide-react": "0.474.0",
+    "next": "16.4.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "^0.171.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "22.10.7",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.7.3"
+  }
+}

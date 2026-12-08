@@ -1,0 +1,1134 @@
+{
+  "widthPx": 1346,
+  "heightPx": 1140,
+  "plots": [
+    {
+      "id": "p1",
+      "label": "1",
+      "kind": "B'",
+      "dim": null,
+      "dimsFt": [
+        81.7,
+        69.9
+      ],
+      "printedSqft": 5266.1,
+      "nominalSqft": null
+    },
+    {
+      "id": "p2",
+      "label": "2",
+      "kind": "B'",
+      "dim": null,
+      "dimsFt": [
+        81.5,
+        68.8
+      ],
+      "printedSqft": 2794.7,
+      "nominalSqft": null
+    },
+    {
+      "id": "p3",
+      "label": "3",
+      "kind": "B'",
+      "dim": null,
+      "dimsFt": [
+        81.5,
+        39.7
+      ],
+      "printedSqft": 2762.2,
+      "nominalSqft": null
+    },
+    {
+      "id": "p4",
+      "label": "4",
+      "kind": "A",
+      "dim": "50'X100'",
+      "dimsFt": [
+        50.0,
+        100.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 5000.0
+    },
+    {
+      "id": "p5",
+      "label": "5",
+      "kind": "B",
+      "dim": "60'X100'",
+      "dimsFt": [
+        60.0,
+        100.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 6000.0
+    },
+    {
+      "id": "p6",
+      "label": "6",
+      "kind": "A",
+      "dim": "50'X100'",
+      "dimsFt": [
+        50.0,
+        100.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 5000.0
+    },
+    {
+      "id": "p7",
+      "label": "7",
+      "kind": "A",
+      "dim": "50'X100'",
+      "dimsFt": [
+        50.0,
+        100.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 5000.0
+    },
+    {
+      "id": "p8",
+      "label": "8",
+      "kind": "D",
+      "dim": "30'X60'",
+      "dimsFt": [
+        30.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1800.0
+    },
+    {
+      "id": "p9",
+      "label": "9",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p10",
+      "label": "10",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p11",
+      "label": "11",
+      "kind": "E'",
+      "dim": "31'X40'",
+      "dimsFt": [
+        31.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1240.0
+    },
+    {
+      "id": "p12",
+      "label": "12",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p13",
+      "label": "13",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p14",
+      "label": "14",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p15",
+      "label": "15",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p16",
+      "label": "16",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p17",
+      "label": "17",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p18",
+      "label": "18",
+      "kind": "E'",
+      "dim": "35'X40'",
+      "dimsFt": [
+        35.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1400.0
+    },
+    {
+      "id": "p19",
+      "label": "19",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p20",
+      "label": "20",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p21",
+      "label": "21",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p22",
+      "label": "22",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p23",
+      "label": "23",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p24",
+      "label": "24",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p25",
+      "label": "25",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p26",
+      "label": "26",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p27",
+      "label": "27",
+      "kind": null,
+      "dim": null,
+      "dimsFt": [
+        43.4,
+        23.6
+      ],
+      "printedSqft": 673.6,
+      "nominalSqft": null
+    },
+    {
+      "id": "p28",
+      "label": "28",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p29",
+      "label": "29",
+      "kind": "C'",
+      "dim": "30'X50'",
+      "dimsFt": [
+        30.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p30",
+      "label": "30",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p31",
+      "label": "31",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p32",
+      "label": "32",
+      "kind": "C'",
+      "dim": "30'X50'",
+      "dimsFt": [
+        30.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p33",
+      "label": "33",
+      "kind": "D",
+      "dim": "30'X60'",
+      "dimsFt": [
+        30.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1800.0
+    },
+    {
+      "id": "p34",
+      "label": "34",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p35",
+      "label": "35",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p36",
+      "label": "36",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p37",
+      "label": "37",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p38",
+      "label": "38",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p39",
+      "label": "39",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p40",
+      "label": "40",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p41",
+      "label": "41",
+      "kind": "C'",
+      "dim": null,
+      "dimsFt": [
+        52.3,
+        48.9
+      ],
+      "printedSqft": 2066.0,
+      "nominalSqft": null
+    },
+    {
+      "id": "p42",
+      "label": "42",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p43",
+      "label": "43",
+      "kind": "C'",
+      "dim": "30'X50'",
+      "dimsFt": [
+        30.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p44",
+      "label": "44",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p45",
+      "label": "45",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p46",
+      "label": "46",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p47",
+      "label": "47",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p48",
+      "label": "48",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p49",
+      "label": "49",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p50",
+      "label": "50",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p51",
+      "label": "51",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p52",
+      "label": "52",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p53",
+      "label": "53",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p54",
+      "label": "54",
+      "kind": null,
+      "dim": null,
+      "dimsFt": [
+        73.3,
+        69.6
+      ],
+      "printedSqft": 4342.1,
+      "nominalSqft": null
+    },
+    {
+      "id": "p55",
+      "label": "55",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p56",
+      "label": "56",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p57",
+      "label": "57",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p58",
+      "label": "58",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p59",
+      "label": "59",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p60",
+      "label": "60",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p61",
+      "label": "61",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p62",
+      "label": "62",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p63",
+      "label": "63",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p64",
+      "label": "64",
+      "kind": "E'",
+      "dim": null,
+      "dimsFt": [
+        78.5,
+        41.7
+      ],
+      "printedSqft": 1788.9,
+      "nominalSqft": null
+    },
+    {
+      "id": "p65",
+      "label": "65",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p66",
+      "label": "66",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p67",
+      "label": "67",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p68",
+      "label": "68",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p69",
+      "label": "69",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p70",
+      "label": "70",
+      "kind": "E'",
+      "dim": "23.17'X40'",
+      "dimsFt": [
+        23.17,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 926.7
+    },
+    {
+      "id": "p71",
+      "label": "71",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p72",
+      "label": "72",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p73",
+      "label": "73",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p74",
+      "label": "74",
+      "kind": "E'",
+      "dim": null,
+      "dimsFt": [
+        41.9,
+        41.7
+      ],
+      "printedSqft": 1415.2,
+      "nominalSqft": null
+    },
+    {
+      "id": "p75",
+      "label": "75",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p76",
+      "label": "76",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p77",
+      "label": "77",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p78",
+      "label": "78",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p79",
+      "label": "79",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p80",
+      "label": "80",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p81",
+      "label": "81",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p82",
+      "label": "82",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p83",
+      "label": "83",
+      "kind": "C",
+      "dim": "25'X50'",
+      "dimsFt": [
+        25.0,
+        50.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1250.0
+    },
+    {
+      "id": "p84",
+      "label": "84",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p85",
+      "label": "85",
+      "kind": "D",
+      "dim": "25'X60'",
+      "dimsFt": [
+        25.0,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1500.0
+    },
+    {
+      "id": "p86",
+      "label": "86",
+      "kind": null,
+      "dim": null,
+      "dimsFt": [
+        43.9,
+        27.9
+      ],
+      "printedSqft": 1037.9,
+      "nominalSqft": null
+    },
+    {
+      "id": "p87",
+      "label": "87",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p88",
+      "label": "88",
+      "kind": "E'",
+      "dim": null,
+      "dimsFt": [
+        44.6,
+        26.0
+      ],
+      "printedSqft": 1217.2,
+      "nominalSqft": null
+    },
+    {
+      "id": "p89",
+      "label": "89",
+      "kind": "D'",
+      "dim": "34.83'X60'",
+      "dimsFt": [
+        34.83,
+        60.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 2090.0
+    },
+    {
+      "id": "p90",
+      "label": "90",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p91",
+      "label": "91",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p92",
+      "label": "92",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p93",
+      "label": "93",
+      "kind": "E",
+      "dim": "25'X40'",
+      "dimsFt": [
+        25.0,
+        40.0
+      ],
+      "printedSqft": null,
+      "nominalSqft": 1000.0
+    },
+    {
+      "id": "p94",
+      "label": "94",
+      "kind": "E'",
+      "dim": null,
+      "dimsFt": [
+        41.7,
+        20.8
+      ],
+      "printedSqft": 767.1,
+      "nominalSqft": null
+    }
+  ]
+}

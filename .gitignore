@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next
+.next/
+out/
+build/
+next-env.d.ts
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.*
+!.env.example
+.vercel
+
+# typescript
+*.tsbuildinfo
+
+# editors
+.idea/
+.vscode/
+__pycache__/
+
+# generated at dev/build time; keeps the on-screen build badge current
+src/lib/build-info.json
+
+# generated extraction/audit outputs; only layout-records.json is app input
+src/lib/generated/layout.json
+src/lib/generated/report.json
+src/lib/geometry-audit.json
